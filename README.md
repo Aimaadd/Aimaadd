@@ -1,4 +1,4 @@
-### Aimad Bentayeb
+### Aimad
 
 AI & Systems Engineer (42) based in France.  
 I design and ship production AI systems alongside low-level Unix/C software — from LLM evaluation pipelines, enterprise RAG, mechanistic interpretability, autonomous agents and computer vision to full-stack web/desktop apps and ELF binary instrumentation.
